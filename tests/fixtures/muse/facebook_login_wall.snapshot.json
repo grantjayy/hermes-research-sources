@@ -1,0 +1,34 @@
+{
+ "stop": false,
+ "err": false,
+ "url": "https://muse.ai/thread/00000000-0000-4000-8000-000000000004",
+ "msgs": [
+  {
+   "role": "user",
+   "txt": "List three recent posts from the @example_brand Facebook Page.",
+   "links": []
+  },
+  {
+   "role": "assistant",
+   "txt": "Meta post search came up empty. I am checking the Facebook Page.",
+   "links": []
+  },
+  {
+   "role": "assistant",
+   "txt": "Browser\nScrolling further to trigger post loading\nOpen browser",
+   "links": []
+  },
+  {
+   "role": "assistant",
+   "txt": "Secure Store\n\nSign in to facebook.com\n\nAdd",
+   "links": [
+    "https://agent.meta.ai/connect/browser-credentials#page_url=https%3A%2F%2Fwww.facebook.com%2Fexample_brand&capture_authorization=REDACTED"
+   ]
+  },
+  {
+   "role": "assistant",
+   "txt": "Facebook needs a sign-in to load the @example_brand Page feed. The public view does not show the recent posts.",
+   "links": []
+  }
+ ]
+}

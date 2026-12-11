@@ -1,0 +1,45 @@
+{
+ "stop": false,
+ "err": false,
+ "url": "https://muse.ai/thread/00000000-0000-4000-8000-000000000002",
+ "msgs": [
+  {
+   "role": "user",
+   "txt": "Find four posts from the @example_brand Facebook Page.",
+   "links": []
+  },
+  {
+   "role": "assistant",
+   "txt": "Found 4 posts from @example_brand via Meta post search.\n\n1. A tour of the new garden.\n2. A reminder about the seed swap.\n3. A preview of the flower beds.\n4. A short video about watering seedlings.",
+   "links": []
+  },
+  {
+   "role": "assistant",
+   "txt": "FA\nView post\nfacebook.com",
+   "links": [
+    "https://www.facebook.com/reel/100000000000000/?locale=en_US"
+   ]
+  },
+  {
+   "role": "assistant",
+   "txt": "FA\nView post\nfacebook.com",
+   "links": [
+    "https://www.facebook.com/example_brand/posts/pfbidFixtureOne?locale=en_US"
+   ]
+  },
+  {
+   "role": "assistant",
+   "txt": "FA\nView post\nfacebook.com",
+   "links": [
+    "https://www.facebook.com/example_brand/posts/pfbidFixtureTwo?locale=en_US"
+   ]
+  },
+  {
+   "role": "assistant",
+   "txt": "FA\nView post\nfacebook.com",
+   "links": [
+    "https://www.facebook.com/reel/100000000000001/?locale=en_US"
+   ]
+  }
+ ]
+}

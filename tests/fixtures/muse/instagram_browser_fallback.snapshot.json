@@ -1,0 +1,41 @@
+{
+ "stop": false,
+ "err": false,
+ "url": "https://muse.ai/thread/00000000-0000-4000-8000-000000000003",
+ "msgs": [
+  {
+   "role": "user",
+   "txt": "Find five recent reels from @example_brand on Instagram.",
+   "links": []
+  },
+  {
+   "role": "assistant",
+   "txt": "Browser\nCompleted \u00b7 Find recent @example_brand Instagram posts\nOpen preview",
+   "links": []
+  },
+  {
+   "role": "assistant",
+   "txt": "While that Instagram check runs, grabbing Muse for Chrome can make future browser checks like this more reliable, since I can use your Chrome browser directly.",
+   "links": []
+  },
+  {
+   "role": "assistant",
+   "txt": "Download Muse for Chrome\n\nmuse.ai",
+   "links": [
+    "https://muse.ai/chrome-extension"
+   ]
+  },
+  {
+   "role": "assistant",
+   "txt": "Found it, with one correction: Meta post search returned no posts. I used a web check to find five recent @example_brand reels.\n\nInstagram, @example_brand, reel 1: a new trail map. https://www.instagram.com/example_brand/reel/Fixture0001/\nInstagram, @example_brand, reel 2: a guided walk. https://www.instagram.com/example_brand/reel/Fixture0002/\nInstagram, @example_brand, reel 3: a spring cleanup. https://www.instagram.com/example_brand/reel/Fixture0003/\nInstagram, @example_brand, reel 4: a picnic area. https://www.instagram.com/example_brand/reel/Fixture0004/\nInstagram, @example_brand, reel 5: a bike route. https://www.instagram.com/example_brand/reel/Fixture0005/\n\nProfile: https://www.instagram.com/example_brand/",
+   "links": [
+    "https://www.instagram.com/example_brand/reel/Fixture0001/",
+    "https://www.instagram.com/example_brand/reel/Fixture0002/",
+    "https://www.instagram.com/example_brand/reel/Fixture0003/",
+    "https://www.instagram.com/example_brand/reel/Fixture0004/",
+    "https://www.instagram.com/example_brand/reel/Fixture0005/",
+    "https://www.instagram.com/example_brand/"
+   ]
+  }
+ ]
+}

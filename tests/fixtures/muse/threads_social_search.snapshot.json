@@ -1,0 +1,62 @@
+{
+ "stop": false,
+ "err": false,
+ "url": "https://muse.ai/thread/00000000-0000-4000-8000-000000000001",
+ "msgs": [
+  {
+   "role": "user",
+   "txt": "List eight Threads posts from @example_brand.",
+   "links": []
+  },
+  {
+   "role": "assistant",
+   "txt": "Found 8 relevant Threads posts via Meta post search.\n\n1. @example_brand shared a new trail map.\n2. @example_brand shared a guided walk.\n3. @example_brand shared a spring cleanup.\n4. @example_brand shared a picnic area.\n5. @example_brand shared a bike route.\n6. @example_brand shared a nature talk.\n7. @example_brand shared a new footbridge.\n8. @example_brand shared a weekend hike.\nhttps://www.threads.com/@example_brand/post/fixture7\nhttps://www.threads.com/@example_brand/post/fixture8",
+   "links": [
+    "https://l.meta.ai/?u=https%3A%2F%2Fwww.threads.com%2F%40example_brand%2Fpost%2Ffixture7",
+    "https://l.meta.ai/?u=https%3A%2F%2Fwww.threads.com%2F%40example_brand%2Fpost%2Ffixture8"
+   ]
+  },
+  {
+   "role": "assistant",
+   "txt": "Example Brand (@example_brand) on Threads\n\nthreads.com",
+   "links": [
+    "https://l.meta.ai/?u=https%3A%2F%2Fwww.threads.com%2F%40example_brand%2Fpost%2Ffixture1"
+   ]
+  },
+  {
+   "role": "assistant",
+   "txt": "Example Brand (@example_brand) on Threads\n\nthreads.com",
+   "links": [
+    "https://l.meta.ai/?u=https%3A%2F%2Fwww.threads.com%2F%40example_brand%2Fpost%2Ffixture2"
+   ]
+  },
+  {
+   "role": "assistant",
+   "txt": "Example Brand (@example_brand) on Threads\n\nthreads.com",
+   "links": [
+    "https://l.meta.ai/?u=https%3A%2F%2Fwww.threads.com%2F%40example_brand%2Fpost%2Ffixture3"
+   ]
+  },
+  {
+   "role": "assistant",
+   "txt": "Example Brand (@example_brand) on Threads\n\nthreads.com",
+   "links": [
+    "https://l.meta.ai/?u=https%3A%2F%2Fwww.threads.com%2F%40example_brand%2Fpost%2Ffixture4"
+   ]
+  },
+  {
+   "role": "assistant",
+   "txt": "Example Brand (@example_brand) on Threads\n\nthreads.com",
+   "links": [
+    "https://l.meta.ai/?u=https%3A%2F%2Fwww.threads.com%2F%40example_brand%2Fpost%2Ffixture5"
+   ]
+  },
+  {
+   "role": "assistant",
+   "txt": "Example Brand (@example_brand) on Threads\n\nthreads.com",
+   "links": [
+    "https://l.meta.ai/?u=https%3A%2F%2Fwww.threads.com%2F%40example_brand%2Fpost%2Ffixture6"
+   ]
+  }
+ ]
+}

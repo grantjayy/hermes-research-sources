@@ -1,0 +1,7 @@
+name: hermes-research-sources
+version: 0.1.0
+description: Read-only YouTube, native Reddit, and Muse research
+python_dependencies:
+  - requests>=2.32.4,<3
+  - youtube-transcript-api>=1.2.2,<2
+  - websockets>=15,<16
